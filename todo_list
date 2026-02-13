@@ -1,0 +1,37 @@
+Base: Postgres
+Framework PHP: Flight Mvc
+
+Catégorie: 1-web
+           2-Style
+           3-Base
+
+Module: 1-Login
+        2-Login
+        3-Login
+
+Nom page: 1-index.php
+          2-index.php
+          3-base.sql
+
+Description: 1-Creation html
+             2-Style css
+             3-Creation de la base de données
+
+Type: 1-Affichage
+      2-Affichage
+      3-Base de données
+
+      Image 1: Titre="Pull bleu marine"Catégorie="Vêtements",Utilisateur="alice", 
+      Image 2: titre="Harry Potter tome 1", Catégorie="livres", Utilisateur= "alice"
+      Image 3: titre="DVD - The Matrix", Catégorie="DVD/Films", Utilisateur= "bob"
+      Image 4: titre="Livre - Clean Code", Catégorie="livres", Utilisateur= "bob"
+      Image 5: titre="Raquette de tennis", Catégorie="Sport", Utilisateur= "charlie"
+      Image 6: titre="Iphone 11", Catégorie="Electronique", Utilisateur= "charlie"
+      
+INSERT INTO object_photos (object_id, photo_path) VALUES 
+(1, '/uploads/pull-laine-et-cachemire-homme-bleu-marine-a2krou-ta28-30-pme531194.1724147855.jpeg.webp'),
+(2, '/uploads/harrypotter.jpg'),
+(3, '/uploads/matrix.jpg'),
+(4, '/uploads/cleancode.jpg'),
+(5, '/uploads/raquette.jpg'),
+(6, '/uploads/iphone.jpg');

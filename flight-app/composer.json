@@ -1,0 +1,7 @@
+{
+    "name": "myapp/flight",
+    "description": "Mon application Flight PHP",
+    "require": {
+        "flightphp/core": "^3.18"
+    }
+}

@@ -1,0 +1,65 @@
+FrontOffice
+tout ce que l’utilisateur voit et utilise :
+ -inscription / login
+ -gérer ses objets
+ -voir les objets des autres
+ -proposer des échanges
+ -accepter/refuser
+ -recherche
+ -historique des propriétaires
+
+Page à créer: 
+  1-)Inscription / Login
+      -register.php
+      -login.php
+Inscription: champs: nom, prénom, email, mot de passe
+login: champs: email, mot de passe
+
+  2-)Gérer ses objets
+      -my_objects.php
+Fonctionnalités:
+  -afficher les objets que l'utilsateur connecté a ajouté
+  -bouton: ajouter, modifier, supprimer
+  -L'objet contient: titre, description, catégorie, prix estimatif, photo
+*table liée: objects
+
+  3-) Ajouter des objets
+      -add_object.php
+Formulaire: titre, description, catégorie, prix, image
+upload de l'image: dans le dossier /publics/uploads/
+
+  4-)Liste des objets des autres utilisateurs
+      -objects.php
+Affichage: photo, titre, catégorie, bouton(Voir détails)
+
+  5-)Fiche objet + Proposer des échanges
+      -exchange.php
+Afficher :info objet, son propriétaire ,liste de mes objets pour proposer échange
+Bouton : (Proposer échange)
+Table exchanges : id, object_offered_id, object_requested_id,status (pending/accepted/refused), date
+
+  6-)Accepter/refuser
+      -manage_exchanges.php
+Afficher: propositions reçues
+Bouton: Accepter/Refuser
+Quand accepter: mettre à jour le status dans la table exchanges(changer de propriétaires)
+
+  7-)Recherche
+Dans la page objects.php: champs input pour rechercher par titre ou catégorie
+Afficher les résultats filtrés
+
+  8-)Historiques des propriétaires
+      -history.php
+Afficher: ancien(ne) propriétaire, date de l'échange, objet échangé
+Table: object_history(object_id,user_id, date)
+
+
+
+1-pourquoi après avoir proposé un échange c'est cette page qui s'affiche 404
+Page non trouvée
+
+Désolé, la page que vous cherchez n'existe pas.
+Accueil Retour*
+
+2-Pourquoi aussi les boutons sur mes objets(gérer), proposition en attente(Voir), Echange effectué(historique), Parcourir(Go) ne fonctionnent pas
+3-J'aimerai ajouter une nouvelle image chaise.jpg dans l'uploads pour la chaise de bureau
